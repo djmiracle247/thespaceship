@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="KEYBOARD" author="Atomix Productions" version="850" date="2026-04-24">
+	<info>https://www.virtualdj.com/manuals/hardware/keyboard/index.html</info>
+	<map value="ALT" action="keyboard_shortcuts" name="" />
+	<map value="RIGHT ALT" action="keyboard_shortcuts" name="" />
+	<map value="SHIFT+ESCAPE" action="settings" name="SETTINGS" />
+	<map value="SHIFT" action="shift" />
+	<map value="RIGHT SHIFT" action="shift" />
+	<map value="LEFT" action="browser_folder" />
+	<map value="RIGHT" action="browser_window &quot;songs&quot;" />
+	<map value="RETURN" action="browser_open_folder" name="SUBFOLDERS" />
+	<map value="K" action="browser_sort key" />
+	<map value="T" action="browser_sort filename" />
+	<map value="B" action="browser_sort bpm" />
+	<map value="CTRL+LEFT" action="deck 1 load &amp; deck 1 select" />
+	<map value="CTRL+RIGHT" action="deck 2 load &amp; deck 2 select" />
+	<map value="SHIFT+LEFT" action="deck 1 unload" />
+	<map value="SHIFT+RIGHT" action="deck 2 unload" />
+	<map value="CTRL+," action="deck 2 clone_deck 1" />
+	<map value="CTRL+." action="deck 1 clone_deck 2" />
+	<map value="SHIFT+," action="deck 2 clone_deck 1" />
+	<map value="SHIFT+." action="deck 1 clone_deck 2" />
+	<map value="NUM+" action="show_splitpanel &apos;folders&apos; !toggle &amp; show_splitpanel &apos;sideview&apos; !toggle &amp; show_splitpanel &apos;info&apos; 0" />
+	<map value="NUM0" action="browser_zoom" />
+	<map value="TAB" action="show_splitpanel &apos;folders&apos; !toggle &amp; show_splitpanel &apos;sideview&apos; !toggle &amp; show_splitpanel &apos;info&apos; 0" />
+	<map value="1" action="deck 1 leftcross" />
+	<map value="2" action="deck 2 leftcross" />
+	<map value="3" action="deck 3 leftcross" />
+	<map value="4" action="deck 4 leftcross" />
+	<map value="ALT+1" action="deck 1 rightcross" />
+	<map value="ALT+2" action="deck 2 rightcross" />
+	<map value="ALT+3" action="deck 3 rightcross" />
+	<map value="ALT+4" action="deck 4 rightcross" />
+	<map value="NUM1" action="deck 1 leftdeck" />
+	<map value="NUM2" action="deck 3 leftdeck" />
+	<map value="NUM3" action="deck 5 leftdeck" />
+	<map value="NUM4" action="deck 2 rightdeck" />
+	<map value="NUM5" action="deck 4 rightdeck" />
+	<map value="NUM6" action="deck 6 rightdeck" />
+	<map value="CTRL+ALT+1" action="set &apos;$lock&apos; 1 &amp; deck 1 effect_active &apos;BC-D1&apos; 1 &amp; wait 500ms &amp; deck 1 effect_parameter &apos;Port&apos; 8081 &amp; deck 2 effect_active &apos;BC-D2&apos; 1 &amp; wait 500ms &amp; deck 2 effect_parameter &apos;Port&apos; 8082 &amp; deck 3 effect_active &apos;BC-D3&apos; 1 &amp; wait 500ms &amp; deck 3 effect_parameter &apos;Port&apos; 8083 &amp; deck 4 effect_active &apos;BC-D4&apos; 1 &amp; wait 500ms &amp; deck 4 effect_parameter &apos;Port&apos; 8084
+" />
+	<map value="`" action="search" />
+	<map value="SPACE" action="browser_zoom" />
+	<map value="ALT+V" action="deck 1 effect_slider 1 41 0.76297% &amp; deck 2 effect_slider 1 41 0.76298% &amp; deck 3 effect_slider 1 41 0.76300% &amp; deck 4 effect_slider 1 41 0.76301% &amp; deck 5 effect_slider 1 41 0.76302% &amp; deck 6 effect_slider 1 41 0.76304%" />
+	<map value="ONINIT" action="deck 1 effect 1 active on &amp; wait 1000ms &amp; deck 2 effect 1 active on &amp; wait 1000ms &amp; deck 3 effect 1 active on &amp; wait 1000ms &amp; deck 4 effect 1 active on &amp; wait 1000ms &amp; deck 5 effect 1 active on &amp; wait 1000ms &amp; deck 6 effect 1 active on &amp; deck 1 effect_slider 1 41 0.7630% &amp; deck 2 effect_slider 1 41 0.7631% &amp; deck 3 effect_slider 1 41 0.7632% &amp; deck 4 effect_slider 1 41 0.7633% &amp; deck 5 effect_slider 1 41 0.7634% &amp; deck 6 effect_slider 1 41 0.7635%" />
+</mapper>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper device="IDJLIVEII" author="Atomix Productions" version="850" date="2026-04-18">
+	<info>http://www.virtualdj.com/manuals/hardware/numark/idjliveii.html</info>
+	<map value="SYNC" action="holding ? pitch 100% : sync" />
+	<map value="CUE" action="var &apos;$shift&apos; ? holding ? toggle &apos;$protected_cue&apos; : smart_cue : get decks 2 ? action_deck 1 ? var &apos;$protected_cue&apos; ? play ? cue_stop : hot_cue ? cue_stop ? cue_stop : pause_stop : cue_stop : cue_stop : action_deck 2 ? var &apos;$protected_cue&apos; ? play ? cue_stop : hot_cue ? cue_stop ? cue_stop : pause_stop : cue_stop : cue_stop : nothing : var &apos;$protected_cue&apos; ? play ? cue_stop : hot_cue ? cue_stop ? cue_stop : pause_stop : cue_stop : cue_stop" />
+	<map value="PLAY_PAUSE" action="play_pause" />
+	<map value="SET" action="device_side &apos;left&apos; ? deck 1 leftdeck ? deck 3 leftdeck &amp; deck 3 select &amp; vinyl_mode off : deck 1 leftdeck &amp; deck 1 select &amp; vinyl_mode off : deck 2 rightdeck ? deck 4 rightdeck &amp; deck 4 select &amp; vinyl_mode off : deck 2 rightdeck &amp; deck 2 select &amp; vinyl_mode off
+" />
+	<map value="VOLUME" action="volume &amp; midi_send &quot;A&quot; 1 CC 10 127" />
+	<map value="CROSSFADER" action="crossfader &amp; blink" />
+	<map value="TREBLE" action="eq_high &amp; eq_mid" />
+	<map value="BASS" action="eq_low" />
+	<map value="MASTER" action="effect_slider 41" />
+	<map value="SCRATCH" action="holding ? deck left wheel_mode &apos;jog,search&apos; +1 &amp; deck right wheel_mode &apos;jog,search&apos; +1 : deck left vinyl_mode &amp; deck right vinyl_mode" />
+	<map value="JOG" action="touchwheel" />
+	<map value="BROWSE" action="browser_scroll" />
+	<map value="LOAD" action="holding 1500ms ? unload : load" />
+	<map value="LED_SYNC" action="sync" />
+	<map value="LED_PLAY_PAUSE" action="loaded ? play ? on : blink" />
+	<map value="LED_SCRATCH" action="wheel_mode &quot;search&quot; ? blink : vinyl_mode" />
+	<map value="JOG_TOUCH" action="touchwheel_touch" />
+	<map value="TRACK_ENTER" action="holding 800ms ? browser_window &apos;folders&apos; ? browser_folder : nothing : browser_window +1" />
+	<map value="PITCHBEND-" action="device_side &apos;left&apos; ? nothing : browser_sort &apos;filename&apos; ? browser_sort &apos;key&apos; : browser_sort &apos;key&apos; ? browser_sort &apos;bpm&apos; : browser_sort &apos;filename&apos;" />
+	<map value="ONINIT" action="deck 1 effect active on &amp; deck 2 effect active on" />
+	<map value="PITCHBEND+" action="device_side &apos;left&apos; ? browser_zoom : var &apos;$mysort&apos; 1 ? browser_sort &apos;key&apos; &amp; set &apos;$mysort&apos; 2 : var &apos;$mysort&apos; 2 ? browser_sort &apos;bpm&apos; &amp; set &apos;$mysort&apos; 0 : browser_sort &apos;filename&apos; &amp; set &apos;$mysort&apos; 1" />
+</mapper>
