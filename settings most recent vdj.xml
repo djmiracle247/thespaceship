@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings>
+	<audioConfig current="config 1">
+		<setup name="config 1">
+			<audio soundcard="asio://9905D554-29FF-417C-B167D59185AA0B04 (Pioneer DDJ ASIO)" leftChannel="1" rightChannel="2" source="master" />
+		</setup>
+	</audioConfig>
+	<automation>
+		<autoBPMMatch>no</autoBPMMatch>
+		<autoPitchLock>no</autoPitchLock>
+		<autoGain>auto</autoGain>
+		<autoKey>no</autoKey>
+		<autoCue>skip silence</autoCue>
+		<smartPlay>no</smartPlay>
+		<smartPlayLimitPitchRange>yes</smartPlayLimitPitchRange>
+		<smartCue>no</smartCue>
+		<smartLoop>yes</smartLoop>
+		<quantizeLoop>no</quantizeLoop>
+		<quantizeSetCue>no</quantizeSetCue>
+		<globalQuantize>1 beat</globalQuantize>
+		<smartScratch>no</smartScratch>
+		<cueLoopAutoSync>yes</cueLoopAutoSync>
+		<resetPitchOnLoad>no</resetPitchOnLoad>
+		<resetEqOnLoad>no</resetEqOnLoad>
+		<resetStemsOnLoad>Pads</resetStemsOnLoad>
+		<resetFXOnLoad>no</resetFXOnLoad>
+		<resetKeyOnLoad>yes</resetKeyOnLoad>
+		<autoHeadphones>always</autoHeadphones>
+		<pflOnSelect>yes</pflOnSelect>
+		<keyMatching>standard</keyMatching>
+	</automation>
+	<controls>
+		<playMode>play-pause</playMode>
+		<cueMode>cue</cueMode>
+		<hotcueMode>play</hotcueMode>
+		<updateHotCueOnCueCombo>yes</updateHotCueOnCueCombo>
+		<loopBackMode>smart</loopBackMode>
+		<loopAutoMove>yes</loopAutoMove>
+		<loopDefault>4.0</loopDefault>
+		<loopRollDefault>0.250</loopRollDefault>
+		<beatjump>1.0</beatjump>
+		<keepPlayingPastEnd>no</keepPlayingPastEnd>
+		<keepPlayStatusOnLoadSong>no</keepPlayStatusOnLoadSong>
+		<eqMode>EZRemix</eqMode>
+		<eqModeDual>Inner</eqModeDual>
+		<stemsBleedMuteVocal>0.80</stemsBleedMuteVocal>
+		<stemsBleedMuteInstru>0.30</stemsBleedMuteInstru>
+		<stemsBleedOnlyVocal>0.0</stemsBleedOnlyVocal>
+		<stemsBleedOnlyInstru>0.0</stemsBleedOnlyInstru>
+		<stemsSplitLeftRight>no</stemsSplitLeftRight>
+		<vinylMode>yes</vinylMode>
+		<masterTempo>yes</masterTempo>
+		<pitchRange>12.0</pitchRange>
+		<autoPitchRange>yes</autoPitchRange>
+		<pitchResetSpeed>1.0</pitchResetSpeed>
+		<faderStart modified="yes">no, no, no, yes</faderStart>
+		<faderStartStop>no</faderStartStop>
+		<crossfaderCurve>Full</crossfaderCurve>
+		<crossfaderDisable>no</crossfaderDisable>
+		<crossfaderCustom />
+		<crossfaderHamster>no</crossfaderHamster>
+		<levelfaderHamster>no</levelfaderHamster>
+		<effects>BC PatchWork VST3|BC PatchWork VST3|BC PatchWork VST3|BC PatchWork VST3|BC PatchWork VST3|BC PatchWork VST3</effects>
+		<internalPluginLocations />
+		<masterEffects />
+		<mixFx>Echo</mixFx>
+		<pluginBanks>Echo,Flanger,Reverb|Cut,Distortion,Wahwah</pluginBanks>
+		<padsPagesOrder />
+		<padsPagesHidden />
+		<sixteenPadsMode>Auto</sixteenPadsMode>
+		<padsPagesChanged />
+		<padsSkinIndependent>no</padsSkinIndependent>
+		<loopPadPage>0</loopPadPage>
+		<autoSortCues>no</autoSortCues>
+		<autoBpmTransitionLength>4.0</autoBpmTransitionLength>
+		<hotcueSavesLoop>yes</hotcueSavesLoop>
+		<defaultStemsEqMode>EZRemix</defaultStemsEqMode>
+	</controls>
+	<skins>
+		<skinWaveformType>shapes</skinWaveformType>
+		<skinOverviewType>auto</skinOverviewType>
+		<skinWaveformScratchType>colors</skinWaveformScratchType>
+		<coloredWaveforms>neutral</coloredWaveforms>
+		<waveUseFrequency>no</waveUseFrequency>
+		<waveGrayOnKill>yes</waveGrayOnKill>
+		<waveformCenter>Centered</waveformCenter>
+		<skinPlayheadShadow>yes</skinPlayheadShadow>
+		<showGridLines>no</showGridLines>
+		<beatCounterRange>16</beatCounterRange>
+		<rhythmZoom>0.250</rhythmZoom>
+		<scratchZoomVertical>0.250</scratchZoomVertical>
+		<rhythmZoomSaved>0.250</rhythmZoomSaved>
+		<scratchZoomSaved>0.250</scratchZoomSaved>
+		<touchScreenMode>no</touchScreenMode>
+		<multiTouchTwoFingerScroll>no</multiTouchTwoFingerScroll>
+		<onScreenKeyboard>Auto</onScreenKeyboard>
+		<keyboardShowKeymapOverlay>yes</keyboardShowKeymapOverlay>
+		<keyboardKeymapOverlayOnStickyKeys>yes</keyboardKeymapOverlayOnStickyKeys>
+		<skinEmptyButtons>no</skinEmptyButtons>
+		<customButtons />
+		<skin3FxLayout>no</skin3FxLayout>
+		<skin6FxLayout>no</skin6FxLayout>
+		<vuMeter>Power</vuMeter>
+		<clockDisplay>12h</clockDisplay>
+		<dateFormat>yyyy/mm/dd</dateFormat>
+		<cueDisplay>name</cueDisplay>
+		<savedLoopDisplay>name</savedLoopDisplay>
+		<displayTime>left</displayTime>
+		<keyDisplay>Musical</keyDisplay>
+		<cpuMeter>audio</cpuMeter>
+		<hideSongInfo>no</hideSongInfo>
+		<tooltip>yes</tooltip>
+		<tooltipDelay>500</tooltipDelay>
+		<showCoverForDragDrop>yes</showCoverForDragDrop>
+		<RPM>33 RPM</RPM>
+		<dialogsColorTheme>automatic</dialogsColorTheme>
+		<cleartype>yes</cleartype>
+		<maximized>1</maximized>
+		<skin modified="yes">Project X:Pro</skin>
+		<skinPosition />
+		<skinWindows />
+		<skinPanels>@rack, @rack6Deck, !@rack2Deck, !@rackvideo, !@rackstems, !@rackstemswaves, !@rackCustom, !@rackfx, !leftdeck1, !leftdeck3, leftdeck5, rightdeck2, !rightdeck4, !rightdeck6</skinPanels>
+		<skinTextzones />
+		<skinSplitState>cover=0.150, sideview=0.650, folders=0.180, info=0.860, effects=(1.0), ads=(0.886792), effects2=1.0, info2=0.80, folders2=0.250, sideview2=0.70, covers=(0.150), sidelist=0.150, cover2=0.150, sideview3=0.650, folders3=0.180, info3=0.860, effects3=(1.0), ads2=(0.889057), cover3=0.150, sideview4=0.650, folders4=0.180, info4=0.860, effects4=(1.0), ads3=(0.886792), cover4=0.150, sideview5=0.650, folders5=0.180, info5=0.860, effects5=(1.0), ads4=(0.886792), effects6=1.0, info6=0.80, folders6=0.250, sideview6=0.70, covers2=(0.150), sidelist2=0.150, effects7=1.0, info7=0.80, folders7=0.250, sideview7=0.70, covers3=(0.150), sidelist3=0.150, effects8=1.0, info8=0.80, folders8=0.250, sideview8=0.70, covers4=(0.150), sidelist4=0.150, cover5=0.150, sideview9=0.650, folders9=0.180, info9=0.860, effects9=(1.0), ads5=(0.886792), cover6=0.150, sideview10=0.650, folders10=0.180, info10=0.860, effects10=(1.0), ads6=(0.886792), cover7=0.150, sideview11=0.650, folders11=0.180, info11=0.860, effects11=(1.0), ads7=(0.886792), effects12=1.0, info12=0.80, folders12=0.250, sideview12=0.70, covers5=(0.150), sidelist5=0.150, effects13=1.0, info13=0.80, folders13=0.250, sideview13=0.70, covers6=(0.150), sidelist6=0.150, effects14=1.0, info14=0.80, folders14=0.250, sideview14=0.70, covers7=(0.150), sidelist7=0.150, cover8=0.150, sideview15=0.650, folders15=0.180, info15=0.860, effects15=(1.0), ads8=(0.889811), cover9=0.150, sideview16=0.650, folders16=0.180, info16=0.860, effects16=(1.0), ads9=(0.886792), cover10=0.150, sideview17=0.650, folders17=0.180, info17=0.860, effects17=(1.0), ads10=(0.886792), effects18=1.0, info18=0.80, folders18=0.250, sideview18=0.70, covers8=(0.150), sidelist8=0.150, effects19=1.0, info19=0.80, folders19=0.250, sideview19=0.70, covers9=(0.150), sidelist9=0.150, effects20=1.0, info20=0.80, folders20=0.250, sideview20=0.70, covers10=(0.150), sidelist10=0.150, cover11=0.150, sideview21=0.650, folders21=0.180, info21=0.860, effects21=(1.0), ads11=(0.886792), cover12=0.150, sideview22=0.650, folders22=0.180, info22=0.860, effects22=(1.0), ads12=(0.886792), cover13=0.150, sideview23=0.650, folders23=0.180, info23=0.860, effects23=(1.0), ads13=(0.886792), effects24=1.0, info24=0.80, folders24=0.250, sideview24=0.70, covers11=(0.150), sidelist11=0.150, effects25=1.0, info25=0.80, folders25=0.250, sideview25=0.70, covers12=(0.150), sidelist12=0.150, effects26=1.0, info26=0.80, folders26=0.250, sideview26=0.70, covers13=(0.150), sidelist13=0.150, cover14=0.150, sideview27=0.650, folders27=0.180, info27=0.860, effects27=(1.0), ads14=(0.889057), cover15=0.150, sideview28=0.650, folders28=0.180, info28=0.860, effects28=(1.0), ads15=(0.886792), cover16=0.150, sideview29=0.650, folders29=0.180, info29=0.860, effects29=(1.0), ads16=(0.886792), effects30=1.0, info30=0.80, folders30=0.250, sideview30=0.70, covers14=(0.150), sidelist14=0.150, effects31=1.0, info31=0.80, folders31=0.250, sideview31=0.70, covers15=(0.150), sidelist15=0.150, effects32=1.0, info32=0.80, folders32=0.250, sideview32=0.70, covers16=(0.150), sidelist16=0.150, cover17=0.150, sideview33=0.650, folders33=0.180, info33=0.860, effects33=(1.0), ads17=(0.886792), cover18=0.150, sideview34=0.650, folders34=0.180, info34=0.860, effects34=(1.0), ads18=(0.886792), cover19=0.150, sideview35=0.650, folders35=0.180, info35=0.860, effects35=(1.0), ads19=(0.886792), effects36=1.0, info36=0.80, folders36=0.250, sideview36=0.70, covers17=(0.150), sidelist17=0.150, effects37=1.0, info37=(0.80), folders37=(0.137854), sideview37=(0.70), covers18=(0.150), sidelist18=0.150, effects38=1.0, info38=0.80, folders38=0.250, sideview38=0.70, covers19=(0.150), sidelist19=0.150, cover20=0.150, sideview39=0.650, folders39=0.180, info39=0.860, effects39=(1.0), ads20=(0.889811), cover21=0.150, sideview40=0.650, folders40=0.180, info40=0.860, effects40=(1.0), ads21=(0.886792), cover22=0.150, sideview41=0.650, folders41=0.180, info41=0.860, effects41=(1.0), ads22=(0.886792), effects42=1.0, info42=0.80, folders42=0.250, sideview42=0.70, covers20=(0.150), sidelist20=0.150, effects43=1.0, info43=0.80, folders43=0.250, sideview43=0.70, covers21=(0.150), sidelist21=0.150, effects44=1.0, info44=0.80, folders44=0.250, sideview44=0.70, covers22=(0.150), sidelist22=0.150, cover23=0.150, sideview45=0.650, folders45=0.180, info45=0.860, effects45=(1.0), ads23=(0.886792), cover24=0.150, sideview46=0.650, folders46=0.180, info46=0.860, effects46=(1.0), ads24=(0.886792), cover25=0.150, sideview47=0.650, folders47=0.180, info47=0.860, effects47=(1.0), ads25=(0.886792), effects48=1.0, info48=0.80, folders48=0.250, sideview48=0.70, covers23=(0.150), sidelist23=0.150, effects49=1.0, info49=0.80, folders49=0.250, sideview49=0.70, covers24=(0.150), sidelist24=0.150, effects50=1.0, info50=0.80, folders50=0.250, sideview50=0.70, covers25=(0.150), sidelist25=0.150, cover26=0.150, sideview51=0.650, folders51=0.180, info51=0.860, effects51=(1.0), ads26=(0.889811), cover27=0.150, sideview52=0.650, folders52=0.180, info52=0.860, effects52=(1.0), ads27=(0.886792), cover28=0.150, sideview53=0.650, folders53=0.180, info53=0.860, effects53=(1.0), ads28=(0.886792), effects54=1.0, info54=0.80, folders54=0.250, sideview54=0.70, covers26=(0.150), sidelist26=0.150, effects55=1.0, info55=0.80, folders55=0.250, sideview55=0.70, covers27=(0.150), sidelist27=0.150, effects56=1.0, info56=0.80, folders56=0.250, sideview56=0.70, covers28=(0.150), sidelist28=0.150, cover29=0.150, sideview57=0.650, folders57=0.180, info57=0.860, effects57=(1.0), ads29=(0.886792), cover30=0.150, sideview58=0.650, folders58=0.180, info58=0.860, effects58=(1.0), ads30=(0.886792), cover31=0.150, sideview59=0.650, folders59=0.180, info59=0.860, effects59=(1.0), ads31=(0.886792), effects60=1.0, info60=0.80, folders60=0.250, sideview60=0.70, covers29=(0.150), sidelist29=0.150, effects61=1.0, info61=0.80, folders61=0.250, sideview61=0.70, covers30=(0.150), sidelist30=0.150, effects62=1.0, info62=0.80, folders62=0.250, sideview62=0.70, covers31=(0.150), sidelist31=0.150, cover32=0.150, sideview63=0.650, folders63=0.180, info63=0.860, effects63=(1.0), ads32=(0.889811), cover33=0.150, sideview64=0.650, folders64=0.180, info64=0.860, effects64=(1.0), ads33=(0.886792), cover34=0.150, sideview65=0.650, folders65=0.180, info65=0.860, effects65=(1.0), ads34=(0.886792), effects66=1.0, info66=0.80, folders66=0.250, sideview66=0.70, covers32=(0.150), sidelist32=0.150, effects67=1.0, info67=0.80, folders67=0.250, sideview67=0.70, covers33=(0.150), sidelist33=0.150, effects68=1.0, info68=0.80, folders68=0.250, sideview68=0.70, covers34=(0.150), sidelist34=0.150, cover35=0.150, sideview69=0.650, folders69=0.180, info69=0.860, effects69=(1.0), ads35=(0.886792), cover36=0.150, sideview70=0.650, folders70=0.180, info70=0.860, effects70=(1.0), ads36=(0.886792), cover37=0.150, sideview71=0.650, folders71=0.180, info71=0.860, effects71=(1.0), ads37=(0.886792), effects72=1.0, info72=0.80, folders72=0.250, sideview72=0.70, covers35=(0.150), sidelist35=0.150, effects73=1.0, info73=0.80, folders73=0.250, sideview73=0.70, covers36=(0.150), sidelist36=0.150, effects74=1.0, info74=0.80, folders74=0.250, sideview74=0.70, covers37=(0.150), sidelist37=0.150, cover38=0.150, sideview75=0.650, folders75=0.180, info75=0.860, effects75=(1.0), ads38=(0.889811), cover39=0.150, sideview76=0.650, folders76=0.180, info76=0.860, effects76=(1.0), ads39=(0.886792), cover40=0.150, sideview77=0.650, folders77=0.180, info77=0.860, effects77=(1.0), ads40=(0.886792), effects78=1.0, info78=0.80, folders78=0.250, sideview78=0.70, covers38=(0.150), sidelist38=0.150, effects79=1.0, info79=0.80, folders79=0.250, sideview79=0.70, covers39=(0.150), sidelist39=0.150, effects80=1.0, info80=0.80, folders80=0.250, sideview80=0.70, covers40=(0.150), sidelist40=0.150, cover41=0.150, sideview81=0.650, folders81=0.180, info81=0.860, effects81=(1.0), ads41=(0.886792), cover42=0.150, sideview82=0.650, folders82=0.180, info82=0.860, effects82=(1.0), ads42=(0.886792), cover43=0.150, sideview83=0.650, folders83=0.180, info83=0.860, effects83=(1.0), ads43=(0.886792), effects84=1.0, info84=0.80, folders84=0.250, sideview84=0.70, covers41=(0.150), sidelist41=0.150, effects85=1.0, info85=0.80, folders85=0.250, sideview85=0.70, covers42=(0.150), sidelist42=0.150, effects86=1.0, info86=0.80, folders86=0.250, sideview86=0.70, covers43=(0.150), sidelist43=0.150, cover44=0.150, sideview87=0.650, folders87=0.180, info87=0.860, effects87=(1.0), ads44=(0.889811), cover45=0.150, sideview88=0.650, folders88=0.180, info88=0.860, effects88=(1.0), ads45=(0.886792), cover46=0.150, sideview89=0.650, folders89=0.180, info89=0.860, effects89=(1.0), ads46=(0.886792), effects90=1.0, info90=0.80, folders90=0.250, sideview90=0.70, covers44=(0.150), sidelist44=0.150, effects91=1.0, info91=(0.80), folders91=0.250, sideview91=0.70, covers45=(0.150), sidelist45=0.150, effects92=1.0, info92=0.80, folders92=0.250, sideview92=0.70, covers46=(0.150), sidelist46=0.150, cover47=0.150, sideview93=0.650, folders93=0.180, info93=0.860, effects93=(1.0), ads47=(0.886792), cover48=0.150, sideview94=0.650, folders94=0.180, info94=0.860, effects94=(1.0), ads48=(0.886792), cover49=0.150, sideview95=0.650, folders95=0.180, info95=0.860, effects95=(1.0), ads49=(0.886792), effects96=1.0, info96=0.80, folders96=0.250, sideview96=0.70, covers47=(0.150), sidelist47=0.150, effects97=1.0, info97=0.80, folders97=0.250, sideview97=0.70, covers48=(0.150), sidelist48=0.150, effects98=1.0, info98=0.80, folders98=0.250, sideview98=0.70, covers49=(0.150), sidelist49=0.150, cover50=0.150, sideview99=0.650, folders99=0.180, info99=0.860, effects99=(1.0), ads50=(0.889811), cover51=0.150, sideview100=0.650, folders100=0.180, info100=0.860, effects100=(1.0), ads51=(0.886792), cover52=0.150, sideview101=0.650, folders101=0.180, info101=0.860, effects101=(1.0), ads52=(0.886792), effects102=1.0, info102=0.80, folders102=0.250, sideview102=0.70, covers50=(0.150), sidelist50=0.150, effects103=1.0, info103=0.80, folders103=0.250, sideview103=0.70, covers51=(0.150), sidelist51=0.150, effects104=1.0, info104=0.80, folders104=0.250, sideview104=0.70, covers52=(0.150), sidelist52=0.150, cover53=0.150, sideview105=0.650, folders105=0.180, info105=0.860, effects105=(1.0), ads53=(0.886792), cover54=0.150, sideview106=0.650, folders106=0.180, info106=0.860, effects106=(1.0), ads54=(0.886792), cover55=0.150, sideview107=0.650, folders107=0.180, info107=0.860, effects107=(1.0), ads55=(0.886792), effects108=1.0, info108=0.80, folders108=0.250, sideview108=0.70, covers53=(0.150), sidelist53=0.150, effects109=1.0, info109=0.80, folders109=0.250, sideview109=0.70, covers54=(0.150), sidelist54=0.150, effects110=1.0, info110=0.80, folders110=0.250, sideview110=0.70, covers55=(0.150), sidelist55=0.150, cover56=0.150, sideview111=0.650, folders111=0.180, info111=0.860, effects111=(1.0), ads56=(0.889811), cover57=0.150, sideview112=0.650, folders112=0.180, info112=0.860, effects112=(1.0), ads57=(0.886792), cover58=0.150, sideview113=0.650, folders113=0.180, info113=0.860, effects113=(1.0), ads58=(0.886792), effects114=1.0, info114=0.80, folders114=0.250, sideview114=0.70, covers56=(0.150), sidelist56=0.150, effects115=1.0, info115=0.80, folders115=0.250, sideview115=0.70, covers57=(0.150), sidelist57=0.150, effects116=1.0, info116=0.80, folders116=0.250, sideview116=0.70, covers58=(0.150), sidelist58=0.150, cover59=0.150, sideview117=0.650, folders117=0.180, info117=0.860, effects117=(1.0), ads59=(0.886792), cover60=0.150, sideview118=0.650, folders118=0.180, info118=0.860, effects118=(1.0), ads60=(0.886792), cover61=0.150, sideview119=0.650, folders119=0.180, info119=0.860, effects119=(1.0), ads61=(0.886792), effects120=1.0, info120=0.80, folders120=0.250, sideview120=0.70, covers59=(0.150), sidelist59=0.150, effects121=1.0, info121=0.80, folders121=0.250, sideview121=0.70, covers60=(0.150), sidelist60=0.150, effects122=1.0, info122=0.80, folders122=0.250, sideview122=0.70, covers61=(0.150), sidelist61=0.150</skinSplitState>
+		<skinRacks />
+	</skins>
+	<audio>
+		<audioAutoDetect modified="yes">no</audioAutoDetect>
+		<exclusiveAudioAccess>no</exclusiveAudioAccess>
+		<splitHeadphones>no</splitHeadphones>
+		<equalizerInHeadphones>yes</equalizerInHeadphones>
+		<headphonesGain>0.50</headphonesGain>
+		<prelistenOutput>0</prelistenOutput>
+		<boothMicrophone>no</boothMicrophone>
+		<microphoneToMaster>yes</microphoneToMaster>
+		<metronomeVolume>2.0</metronomeVolume>
+		<gainSliderIncludesAutoGain>yes</gainSliderIncludesAutoGain>
+		<faderCurve>0.50</faderCurve>
+		<zeroDB>Default</zeroDB>
+		<rampStartTime>0.0</rampStartTime>
+		<rampStopTime>0.0</rampStopTime>
+		<rampScratchTime>0.10</rampScratchTime>
+		<equalizerFrequencySpread>Default</equalizerFrequencySpread>
+		<equalizerLowFrequency>200</equalizerLowFrequency>
+		<equalizerMidFrequency>1700</equalizerMidFrequency>
+		<equalizerHighFrequency>6500</equalizerHighFrequency>
+		<filterDefaultResonance>Default</filterDefaultResonance>
+		<fxProcessing>Pre-fader</fxProcessing>
+	</audio>
+	<video>
+		<useVideoSkin>yes</useVideoSkin>
+		<videoSkin>for Live:live</videoSkin>
+		<showVideoSkinOnPreview>yes</showVideoSkinOnPreview>
+		<videoLogo modified="yes">no</videoLogo>
+		<videoLogoImage />
+		<videoLogoSize>Medium</videoLogoSize>
+		<videoLogoPosition>Right-Top</videoLogoPosition>
+		<videoCrossfader>Smart</videoCrossfader>
+		<videoVolumeLink>no</videoVolumeLink>
+		<videoTransition modified="yes">Satellite</videoTransition>
+		<videoRandomTransition>no</videoRandomTransition>
+		<videoFx modified="yes">Boom</videoFx>
+		<videoAudioOnlyVisualisation>Shader</videoAudioOnlyVisualisation>
+		<letterBoxing>bars</letterBoxing>
+		<videoFPS>30</videoFPS>
+		<videoMicroFrames>Smart</videoMicroFrames>
+		<videoResampleQuality>Medium</videoResampleQuality>
+		<videoShaderQuality>Auto</videoShaderQuality>
+		<videoUseDXVA>yes</videoUseDXVA>
+		<videoDriver>Intel(R) HD Graphics 4600</videoDriver>
+		<videoMaxMemory>0</videoMaxMemory>
+		<videoForceFullscreen>0</videoForceFullscreen>
+		<videoDelay>0.0</videoDelay>
+		<videoWindowAlwaysOnTop>yes</videoWindowAlwaysOnTop>
+		<videoWindowPosition />
+		<videoCreateLinkOnDrop>yes</videoCreateLinkOnDrop>
+		<startVideoOnLoad>yes</startVideoOnLoad>
+	</video>
+	<karaoke>
+		<karaokeBackground>Default</karaokeBackground>
+		<karaokeBackgroundMusic>automix</karaokeBackgroundMusic>
+		<karaokeBackgroundImage />
+		<karaokeBackgroundVolume>0.750</karaokeBackgroundVolume>
+		<karaokeVideoSkin>for Karaoke:karaoke</karaokeVideoSkin>
+		<karaokeSkipSilence>yes</karaokeSkipSilence>
+		<karaokeAutoRemovePlayed>yes</karaokeAutoRemovePlayed>
+		<karaokeDualDeck>no</karaokeDualDeck>
+	</karaoke>
+	<controllers>
+		<mixerOrder>3124</mixerOrder>
+		<controllerTakeoverMode>Pickup</controllerTakeoverMode>
+		<controllerTakeoverModePitch>Pickup</controllerTakeoverModePitch>
+		<touchWheelBackspin>yes</touchWheelBackspin>
+		<touchWheelForwardspin>no</touchWheelForwardspin>
+		<touchWheelSpinThreshold>0.80</touchWheelSpinThreshold>
+		<jogSensitivityScratch>1.0</jogSensitivityScratch>
+		<jogSensitivityCue>0.50</jogSensitivityCue>
+		<jogSensitivityBend>0.050</jogSensitivityBend>
+		<jogVibrationProtection>0</jogVibrationProtection>
+		<motorWheelInstantPlay>yes</motorWheelInstantPlay>
+		<motorWheelInstantStop>yes</motorWheelInstantStop>
+		<motorWheelSmoothPercent>75.0</motorWheelSmoothPercent>
+		<motorWheelLockTime>1.0</motorWheelLockTime>
+		<controllerRefreshRate>0</controllerRefreshRate>
+		<controllerWaveFormZoom>3</controllerWaveFormZoom>
+		<disableBuiltInDefinitions>no</disableBuiltInDefinitions>
+		<createMidiLog>no</createMidiLog>
+		<midiLogLevel>Default</midiLogLevel>
+		<showControllersSubDevices>no</showControllersSubDevices>
+		<controllersCustomization>
+			<controller name="KEYBOARD" mapper="KEYBOARD - KEYBOARD MASTER LAYOUT" />
+		</controllersCustomization>
+		<djcButtons />
+		<controllerState />
+		<controllerMenu />
+	</controllers>
+	<timecode>
+		<timecodeMode>smart</timecodeMode>
+		<timecodeType>AutoDetect</timecodeType>
+		<timecodeLeadInTime>0.0</timecodeLeadInTime>
+		<timecodeAntiSkip>3</timecodeAntiSkip>
+		<timecodeNeedleDropSync>yes</timecodeNeedleDropSync>
+		<timecodePitchSliderIgnoreBend>yes</timecodePitchSliderIgnoreBend>
+		<timecodeSilence>0.20</timecodeSilence>
+		<timecodeCalibrationVolume>1.0</timecodeCalibrationVolume>
+		<timecodeCalibrationPhase>0.0</timecodeCalibrationPhase>
+	</timecode>
+	<sampler>
+		<samplerBank>AUDIO FX</samplerBank>
+		<samplerTriggerMode>on/off</samplerTriggerMode>
+		<samplerDefaultLoopMode>locked</samplerDefaultLoopMode>
+		<samplerForceNbColumns>0</samplerForceNbColumns>
+		<samplerExportLossless>no</samplerExportLossless>
+		<samplerDontSaveSource>no</samplerDontSaveSource>
+		<samplerOutputToTriggerDeck>no</samplerOutputToTriggerDeck>
+		<samplerRootFolder />
+		<samplerOutputDeck>0</samplerOutputDeck>
+		<samplerApplyEffectsOnDeckOutput>no</samplerApplyEffectsOnDeckOutput>
+		<samplerVideoVolumeLink>yes</samplerVideoVolumeLink>
+		<autoSideview>yes</autoSideview>
+		<samplerImageSize>small</samplerImageSize>
+		<samplerHeadphones>yes</samplerHeadphones>
+		<samplerShowEffects>no</samplerShowEffects>
+		<samplerSpanAcrossDecks modified="yes">yes</samplerSpanAcrossDecks>
+		<samplerHideDefaultBanks>no</samplerHideDefaultBanks>
+		<samplerHideLegacyBanks>yes</samplerHideLegacyBanks>
+		<samplerShowWaveform>yes</samplerShowWaveform>
+		<samplerIndependentDeckBanks>no</samplerIndependentDeckBanks>
+		<samplerRecordStemsPads>Vocal, Vocal, Vocal, Vocal, HiHat+Kick, HiHat+Kick, HiHat+Kick, HiHat+Kick</samplerRecordStemsPads>
+		<samplerRecordLength>followloop</samplerRecordLength>
+	</sampler>
+	<browser>
+		<fileFormats>mp3,wav,cda,wma,asf,ogg,m4a,aac,aif,aiff,flac,mpc,ape,weba,opus,vdj,vdjcache,vdjedit,vdjsample,mp4,ogm,ogv,avi,mpg,mpeg,wmv,vob,mov,divx,m4v,mkv,flv,webm,vdjcachev,apng</fileFormats>
+		<rootFoldersLocation>LocalMusic=root, OnlineMusic=root, Ideas=root, Stems=root, MyLists=root, MyMusic=LocalMusic, MyVideos=LocalMusic, Drives=LocalMusic, Desktop=LocalMusic, Crates=LocalMusic, iTunes=LocalMusic, Traktor=hidden, RekordBox=LocalMusic, Sampler=LocalMusic, CDJExport=LocalMusic, CloudDrive=OnlineMusic, IDJPool=OnlineMusic, VJPro=OnlineMusic, Digitrax=OnlineMusic, Sunfly=OnlineMusic, Deezer=OnlineMusic, Tidal=OnlineMusic, Xiami=OnlineMusic, SoundCloud=OnlineMusic, Beatport=OnlineMusic, Beatsource=OnlineMusic, Charts=Ideas, GeniusDJ=Ideas, AskTheDJ=Ideas, History=Ideas, Filters=Ideas</rootFoldersLocation>
+		<iTunesDatabaseFile>C:\Users\Miracle\Music\iTunes\iTunes Library.xml</iTunesDatabaseFile>
+		<seratoFolder>C:\Users\Miracle\Music\_Serato_</seratoFolder>
+		<traktorFolder />
+		<rekordboxFolder />
+		<importV7Databases>yes</importV7Databases>
+		<ignoreDrives />
+		<readOnly>no</readOnly>
+		<searchInFolder>yes</searchInFolder>
+		<searchInDB>yes</searchInDB>
+		<searchInContentUnlimited>yes</searchInContentUnlimited>
+		<searchInOnlineCatalogs>yes</searchInOnlineCatalogs>
+		<ContentUnlimitedWhenEmpty>yes</ContentUnlimitedWhenEmpty>
+		<OnlineCatalogsWhenEmpty>yes</OnlineCatalogsWhenEmpty>
+		<ContentUnlimitedCatalogs />
+		<OnlineCatalogs />
+		<onlineCatalogsContentPreference>All</onlineCatalogsContentPreference>
+		<showMusic>no</showMusic>
+		<showVideo>no</showVideo>
+		<showKaraoke>no</showKaraoke>
+		<searchFields>7</searchFields>
+		<browserColumns>file=file(79.08),leng(8.93),bpm(6.17),key(5.82)|side=file(68.75),bpm(16.87),key(14.38)</browserColumns>
+		<browserSort>file=Length|side=File Name</browserSort>
+		<browserGridColumns />
+		<infoviewColumns>alba,titl,arti,mix,year,albu,genr,bpm,key,leng,1see,Xply,play,comm,usr1,usr2</infoviewColumns>
+		<showHorizontalSideList>no</showHorizontalSideList>
+		<lockFolderOrder>no</lockFolderOrder>
+		<keepSortOrder>yes</keepSortOrder>
+		<rememberRecurse>no</rememberRecurse>
+		<browserSearchByFirstLetter>no</browserSearchByFirstLetter>
+		<lastSelectedFolder modified="yes">F:\THE LIBRARY\SOUL TRAIN 70s DISCO &amp; FUNK</lastSelectedFolder>
+		<coverFlow>smart</coverFlow>
+		<lastTrackListDate />
+		<historyDelay>45</historyDelay>
+		<writeHistory>yes</writeHistory>
+		<prelistenVisible>yes</prelistenVisible>
+		<prelistenStopOnChange>no</prelistenStopOnChange>
+		<prelistenStartPos>-1.0</prelistenStartPos>
+		<autoSearchDB>yes</autoSearchDB>
+		<showZipKaraoke>yes</showZipKaraoke>
+		<showM3UAsFolders>yes</showM3UAsFolders>
+		<fontSize modified="yes">1.50</fontSize>
+		<browserPadding modified="yes">Small</browserPadding>
+		<browserBPMDigits>1</browserBPMDigits>
+		<savePlaylist>yes</savePlaylist>
+		<saveUnplayedToSidelist>no</saveUnplayedToSidelist>
+		<removePlayedFromSidelist>no</removePlayedFromSidelist>
+		<browserTextFit>smart</browserTextFit>
+		<tracklistFormat>%author - %title</tracklistFormat>
+		<shellIcons>no</shellIcons>
+		<sideviewShortcuts>C:\Users\Miracle\Music</sideviewShortcuts>
+		<sideViewShortcutsHidden />
+		<sideView modified="yes">C:\Users\Miracle\Music</sideView>
+		<gridView>no</gridView>
+		<triggerPadView>yes</triggerPadView>
+		<sideViewReco>remixes</sideViewReco>
+		<RemixesViewProvider>iDJPool</RemixesViewProvider>
+		<liveFeedbackProviders>Online</liveFeedbackProviders>
+		<logUnsuccessfulSearches>no</logUnsuccessfulSearches>
+		<shazam />
+		<chartsCountry />
+		<filterFolderSplitGenreBySlash>yes</filterFolderSplitGenreBySlash>
+		<browserAutoZoom>no</browserAutoZoom>
+		<browserFontSizeButtons>no</browserFontSizeButtons>
+		<browserDaysSongsAreNew>7</browserDaysSongsAreNew>
+		<browserAutoOpenNewDrive>yes</browserAutoOpenNewDrive>
+		<cdjExportStemsConfig>Acapella=vocals, Instrumental=instru+bass+kick+hihat, Melody=instru+bass, Beat=kick+hihat</cdjExportStemsConfig>
+		<cdjExportStems>Acapella</cdjExportStems>
+		<cdjExportCompatibility>CDJ2000</cdjExportCompatibility>
+		<cdjExportShowAllDrives>no</cdjExportShowAllDrives>
+		<cdjExportAutoSyncCues>Full</cdjExportAutoSyncCues>
+		<cdjExportCuesAsMemoryPoints>no</cdjExportCuesAsMemoryPoints>
+		<quickFilters />
+		<colorRules />
+		<user1FieldName>User 1</user1FieldName>
+		<user2FieldName>User 2</user2FieldName>
+		<favoriteGenres />
+		<favoriteTags1>hit, crowd pleaser, early night, late night, popular, high energy</favoriteTags1>
+		<favoriteTags2>wedding, birthday, kids, bar mitzvah, church, underground</favoriteTags2>
+		<browserShortcuts />
+		<browserShortcutsIcons />
+		<browserShortcutsCustomIconFile />
+		<browserShortcutsDefaultIcon>-1</browserShortcutsDefaultIcon>
+		<browserPreviousFoldersButton>no</browserPreviousFoldersButton>
+		<browserShowSideviewInLists>no</browserShowSideviewInLists>
+		<disableHotplugForNewLists>no</disableHotplugForNewLists>
+		<disableDuplicateForNewLists>no</disableDuplicateForNewLists>
+		<browserAutoExportM3U>no</browserAutoExportM3U>
+		<browserShowLegacyM3UPlaylists>no</browserShowLegacyM3UPlaylists>
+	</browser>
+	<tags>
+		<getTagsAuto>yes</getTagsAuto>
+		<setTagsAuto modified="yes">yes</setTagsAuto>
+		<coverDownload>exact</coverDownload>
+		<getTitleFromTags>yes</getTitleFromTags>
+		<getRatingFromTags>no</getRatingFromTags>
+		<getCommentFromTags>yes</getCommentFromTags>
+		<getCuesFromTags>for new files</getCuesFromTags>
+		<getTagFromZip>yes</getTagFromZip>
+		<getRemixWhenParsingFilenames>yes</getRemixWhenParsingFilenames>
+		<useKeyFromTag>no</useKeyFromTag>
+		<cleanTagsInDeckDisplay>yes</cleanTagsInDeckDisplay>
+	</tags>
+	<automix>
+		<automixMode>smart</automixMode>
+		<fadeLength>4.0</fadeLength>
+		<automixRepeat>no</automixRepeat>
+		<automixAutoRemovePlayed>no</automixAutoRemovePlayed>
+		<automixDualDeck>no</automixDualDeck>
+		<autoMixBeatMatchOnFade>yes</autoMixBeatMatchOnFade>
+		<automixSkipLength>4.0</automixSkipLength>
+		<automixMaxLength>0</automixMaxLength>
+		<automixDoubleClick>mix now</automixDoubleClick>
+		<automixTempoMode>keep pitch</automixTempoMode>
+	</automix>
+	<internet>
+		<internetProxyURL />
+		<internetProxyPort />
+		<internetProxyUsername />
+		<internetProxyPassword />
+		<internetLogin />
+		<stayLoggedIn>yes</stayLoggedIn>
+		<dontLogin>no</dontLogin>
+		<oneTimeMsg>0</oneTimeMsg>
+		<checkUpdates>yes</checkUpdates>
+		<earlyAccessUpdates>no</earlyAccessUpdates>
+		<sendHistory>yes</sendHistory>
+		<sendAnonymousStats>yes</sendAnonymousStats>
+		<autoRefreshDRM>yes</autoRefreshDRM>
+		<liveFeedback>yes</liveFeedback>
+		<liveFeedbackExperimental>no</liveFeedbackExperimental>
+		<usageStats>Skin: Default:Starter, Use: Sidelist, Latency: 480, OS: Win64 100 64, Country: CA, Dpi: 100, Language: English, Samplerate: 44100, Screen: 1366x768, Gpu: Intel(R) HD Graphics 4600, Gpu: NO-NVIDIA, Use: CU-Audio, Use: CU-Video, Use: CU-Karaoke, Build: 850.7921.pc64, Sound: mas:default:1/2 , WindowsBuild: 19045, Use: AutoBPMOff, Use: loopBack=smart, Use: stemsMode=Prepared, Use: stemsFix=Don&apos;t use GPU, Controller: IDJLIVEII, Controller: PIONEER DDJ-T1, Latency: 1024, Sound: mas:asio-ASIO4ALL v2:1/2 , Latency: 256, Skin: Project X:Pro, Fx: Filter:internal, Fx: Stems:internal, Sound: mas:asio-Pioneer DDJ ASIO:1/2 , Use: FavoriteFolder, Use: PlaylistFolder, Use: VirtualFolder, Build: 850.8472.pc64</usageStats>
+		<netsearchVideoQuality>hd720</netsearchVideoQuality>
+		<netsearchAudioQuality>high</netsearchAudioQuality>
+		<xiamiLogin />
+		<deezerAccessCode />
+		<deezerLoginStatus>0</deezerLoginStatus>
+		<soundcloudRefreshCode />
+		<soundcloudAccessCode2 />
+		<tidalRefreshCode />
+		<tidalAccessCode2 />
+		<gdriveRefreshCode />
+		<dropboxRefreshCode />
+		<onedriveRefreshCode />
+		<icloudRefreshCode />
+		<cloudDriveEngine>ask</cloudDriveEngine>
+		<cloudDriveFullAccess>no</cloudDriveFullAccess>
+		<cloudDriveSync />
+		<iRemote>no</iRemote>
+		<iRemoteList />
+		<iRemoteDefaultPort>4243</iRemoteDefaultPort>
+		<vdjRemoteDevices />
+		<vdjRemoteIPs />
+		<os2l>auto</os2l>
+		<os2lDirectIp />
+		<askTheDJMonitoring>folder</askTheDJMonitoring>
+		<askTheDJFrequency>5</askTheDJFrequency>
+		<askTheDJTwitterHashtag />
+		<liveFeedbackUseBpm>yes</liveFeedbackUseBpm>
+		<cloudDriveSynchronization>one-way</cloudDriveSynchronization>
+		<cloudDrivePauseSync>no</cloudDrivePauseSync>
+	</internet>
+	<record>
+		<recordFile />
+		<recordFormat>mp3</recordFormat>
+		<recordQuality>mid</recordQuality>
+		<recordAutoStart>no</recordAutoStart>
+		<recordWaitForSound>yes</recordWaitForSound>
+		<recordOverwrite>change filename</recordOverwrite>
+		<recordAutoSplit>no</recordAutoSplit>
+		<recordWriteCueFile>no</recordWriteCueFile>
+		<recordVideoResolution>1280x720</recordVideoResolution>
+		<recordVideoHardwareAcceleration>Automatic</recordVideoHardwareAcceleration>
+		<recordMicrophone>yes</recordMicrophone>
+		<recordBitDepth>16-bit</recordBitDepth>
+		<recordVideoFps>30</recordVideoFps>
+		<recordVideoCodec>default</recordVideoCodec>
+	</record>
+	<broadcast>
+		<broadcastMode>direct</broadcastMode>
+		<broadcastVideoQuality>mid</broadcastVideoQuality>
+		<broadcastVideoQualityCustom />
+		<broadcastServers />
+		<broadcastServer>default</broadcastServer>
+		<broadcastDirectFormat>mp3</broadcastDirectFormat>
+		<broadcastDirectPort>8000</broadcastDirectPort>
+		<broadcastDirectQuality>medium</broadcastDirectQuality>
+		<broadcastDirectMaxClients>64</broadcastDirectMaxClients>
+		<broadcastDirectName />
+		<broadcastSongInfo>yes</broadcastSongInfo>
+		<broadcastSongInfoFormat>%artist - %titleremix</broadcastSongInfoFormat>
+		<podcastName>My VirtualDJ Mix</podcastName>
+		<broadcastVideoProvider>0</broadcastVideoProvider>
+		<broadcastVideoURL />
+		<broadcastVideoKey />
+	</broadcast>
+	<options>
+		<language>English</language>
+		<loadSecurity>on</loadSecurity>
+		<endOfSongWarning>30</endOfSongWarning>
+		<autoDiscMarker>no</autoDiscMarker>
+		<sandboxSplitHeadphones>yes</sandboxSplitHeadphones>
+		<sandboxPreviewOnly>no</sandboxPreviewOnly>
+		<VDJScriptGlobalVariables>$projx_theme=0=0.00000, $projx_customicons=0=0.00000, $skintext=0=0.00000, $browsertext=0=0.00000, $browsercolor=0=0.00000, $projx_deckcolor=0=0.00000, $projx_wavepos=0=0.00000, $mirrordecks=0=0.00000, $projxskinversion=0=*Project X b1.1.5 - 06/08//20, $controllerLogo=0=0.00000, $controllerzoom=0=0.00000, $infoBlackBG=1=0.00000, $deckIdent=1=0.00000, $activedeckblink=1=0.00000, $splitcustombuttons=1=0.00000, $eqkills=1=0.00000, $projx_browsercolor1=0=0.00000, $projx_browsercolor2=0=0.00000, $projx_browsercolor3=0=0.00000, $bsp_bcastalerts=0=0.00000, $mirrorbeats=0=0.00000, $projx_radioLogo=0=0.00000, $projx_videoLogo=0=0.00000</VDJScriptGlobalVariables>
+		<crashGuard>yes</crashGuard>
+		<crashReportLevel>0</crashReportLevel>
+		<poiEditorShowAll>no</poiEditorShowAll>
+		<poiEditorSnap>no</poiEditorSnap>
+		<database>1777128531</database>
+		<lastUsedBuild>8472</lastUsedBuild>
+		<lastUse>0</lastUse>
+		<timestamp>873745941</timestamp>
+		<nonColoredPoi>Default</nonColoredPoi>
+		<colorPicker>auto</colorPicker>
+		<colorPickersystemCustom />
+		<lightShowProgram>Auto</lightShowProgram>
+		<settingPage modified="yes">Options</settingPage>
+		<showTutorials modified="yes">no</showTutorials>
+		<shopDemoMode>no</shopDemoMode>
+		<dontShowAgain>IDJLIVEII-detected, PIONEER DDJ-T1-detected</dontShowAgain>
+		<autoUpdateFailedCount>0</autoUpdateFailedCount>
+		<autoUpdateFailedSvn>0</autoUpdateFailedSvn>
+		<autoUpdateFailedTime />
+		<vstFxFolder />
+		<showTipOfTheDay>yes</showTipOfTheDay>
+		<tipOfTheDayAlreadySeen />
+		<skinStarterTip>20568</skinStarterTip>
+		<limitedEdition>no</limitedEdition>
+		<forceLite>no</forceLite>
+		<startOfDayHour>8</startOfDayHour>
+		<eventSchedule />
+		<automaticDatabaseBackupPeriod>0</automaticDatabaseBackupPeriod>
+		<databaseBackupLast modified="yes">1777136364</databaseBackupLast>
+		<databaseBackupLocation />
+		<watchFolders />
+	</options>
+	<performance>
+		<stemsRealtimeSeparation>Prepared</stemsRealtimeSeparation>
+		<stemsSavedStems>Manual</stemsSavedStems>
+		<stemsGPU>Automatic</stemsGPU>
+		<stemsFix>Don&apos;t use GPU</stemsFix>
+		<stemsSavedFolder />
+		<stemsFixExtra />
+		<stemsSpeed>742, 0</stemsSpeed>
+		<skinUseLowPowerGPU>Default</skinUseLowPowerGPU>
+		<skinFPS>30</skinFPS>
+		<sampleRate>44100</sampleRate>
+		<latency>256</latency>
+		<ultraLatency>yes</ultraLatency>
+		<maxPreloadLength>60</maxPreloadLength>
+		<maxStemLength>60</maxStemLength>
+		<pitchQuality>2</pitchQuality>
+		<scratchFilterQuality>12</scratchFilterQuality>
+		<songLoadPriority>normal</songLoadPriority>
+		<experimentalBeatAnalyzer>no</experimentalBeatAnalyzer>
+		<experimentalSkinEngine>auto</experimentalSkinEngine>
+		<experimentalWaveColors>yes</experimentalWaveColors>
+		<safeVideoDecode>no</safeVideoDecode>
+		<analyzeSongsOnView>no</analyzeSongsOnView>
+		<keepBPMonAnalyzerUpdate>no</keepBPMonAnalyzerUpdate>
+		<peakAudioCpu>0.0</peakAudioCpu>
+		<peakAudioCpuStems>0.0</peakAudioCpuStems>
+	</performance>
+</settings>
